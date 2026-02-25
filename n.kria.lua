@@ -143,7 +143,7 @@ function enc(n,d) Onboard:enc(n,d) end
 function g.key(x,y,z) gkeys:key(x,y,z) end
 
 function clock.transport.start() data:set_global_val('playing',1); post('play') end
-function clock.transport.stop() data:global_set_val('playing',0); post('stop') end
+function clock.transport.stop() data:set_global_val('playing',0); post('stop') end
 
 function post(str,intro) 
 	-- second arg: send true if we shouldn't interrupt the intro sequence.
